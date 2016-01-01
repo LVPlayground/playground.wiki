@@ -13,19 +13,19 @@ feature set, taking full advantage of our website and database.
 The following features are currently being considered for implementation. Each
 will be detailed in its own section further down.
 
-  1. In-game features
-    1.1. Registering a gang
-    1.2. Joining and leaving a gang
-    1.3. Managing a gang
-  2. Website features
-    2.1. Additions to player profiles
-    2.2. Gang profiles
-    2.3. Managing a gang
-  3. Administrative policies
-    3.1. Reading and participating in gang conversations
-    3.2. Changing gang members and settings
-    3.3. Intervening with gang-related issues
-    3.4. Dealing with inactive gangs
+1. In-game features
+    1. Registering a gang
+    2. Joining and leaving a gang
+    3. Managing a gang
+2. Website features
+    1. Additions to player profiles
+    2. Gang profiles
+    3. Managing a gang
+3. Administrative policies
+    1. Reading and participating in gang conversations
+    2. Changing gang members and settings
+    3. Intervening with gang-related issues
+    4. Dealing with inactive gangs
 
 Note that we plan to implement these features iteratively - they will not all
 be available at once.
